@@ -8,7 +8,7 @@ This project is designed as a beginner-friendly portfolio example.
 
 ## Risk Register
 
-| Asset              | Threat                  | Vulnerability                  | Risk Level | Mitigation                          |
+| Asset             | Threat                 | Vulnerability                  | Risk Level| Mitigation                          |
 |-------------------|------------------------|--------------------------------|-----------|-------------------------------------|
 | Employee Accounts | Phishing Attack        | Lack of security awareness     | High      | Conduct phishing awareness training |
 | Web Application   | SQL Injection          | Poor input validation          | High      | Implement input validation & WAF    |
